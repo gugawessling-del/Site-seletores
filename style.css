@@ -1,0 +1,370 @@
+/* ========================================
+   RESET E AJUSTES GERAIS
+   ======================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  line-height: 1.6;
+  color: #334155;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ========================================
+   CABEÇALHO
+   ======================================== */
+.cabecalho {
+  background: linear-gradient(135deg, #d01818 0%, #1d4ed8 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  box-shadow: 0 20px 40px rgba(29, 78, 216, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.logo img {
+  width: 80px;
+  height: auto;
+}
+
+.titulo h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.titulo p {
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+/* ========================================
+   ESTRUTURA PRINCIPAL
+   ======================================== */
+.pagina {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bloco {
+  background: white;
+  margin-bottom: 2rem;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.bloco h2 {
+  color: #1e293b;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid #e2e8f0;
+  font-weight: 700;
+}
+
+/* ========================================
+   CARDS E COLUNAS
+   ======================================== */
+.card {
+  background: #f8fafc;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 5px solid #3b82f6;
+  margin-bottom: 1.5rem;
+}
+
+.card h3 {
+  color: #1e40af;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.duas-colunas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .duas-colunas {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========================================
+   SELETORES DE EXEMPLO
+   ======================================== */
+p {
+  color: #334155;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.destaque {
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+  font-weight: bold;
+  padding: 1rem;
+  padding-left: 1.5rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+#aviso-unico {
+  color: #8b0000;
+  font-style: italic;
+  background: #fee2e2;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #dc2626;
+}
+
+/* ========================================
+   COMBINADORES
+   ======================================== */
+nav a {
+  text-decoration: none;
+  color: #1d4ed8;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  background: #dbeafe;
+}
+
+.menu-filho > li {
+  background: #f8fafc;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.25rem;
+  border-radius: 8px;
+  list-style: none;
+}
+
+/* ========================================
+   PSEUDO-CLASSES
+   ======================================== */
+.botao-link {
+  display: inline-block;
+  background: #3b82f6;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  margin: 1rem 0;
+}
+
+.botao-link:hover {
+  background: #1d4ed8;
+  color: white;
+  transform: translateY(-1px);
+}
+
+input:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.formulario-exemplo {
+  margin: 1rem 0;
+}
+
+.formulario-exemplo label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.formulario-exemplo input {
+  width: 100%;
+  max-width: 250px;
+  padding: 0.75rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.lista-zebrada li:nth-child(2n) {
+  background: #e0f2fe;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.25rem;
+  border-radius: 8px;
+  list-style: none;
+}
+
+/* ========================================
+   PSEUDO-ELEMENTOS
+   ======================================== */
+.aviso-pseudo::before {
+  content: ">> ";
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.aviso-pseudo::after {
+  content: " <<";
+  color: #ea580c;
+  font-weight: bold;
+}
+
+.frase-pseudo::first-letter {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0b51bb;
+  float: left;
+  line-height: 1;
+  margin-right: 0.5rem;
+}
+
+/* ========================================
+   ESPECIFICIDADE
+   ======================================== */
+#principal {
+  color: #b91c1c !important;
+  background: #fef2f2;
+  border-left: 4px solid #dc2626;
+  padding: 1.25rem;
+  padding-left: 1.75rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.conflito {
+  border-left-color: #f59e0b !important;
+}
+
+/* ========================================
+   RESUMO E RODAPÉ
+   ======================================== */
+.resumo {
+  list-style: none;
+  padding-left: 0;
+}
+
+.resumo li {
+  background: linear-gradient(90deg, #dbeafe 0%, #bfdbfe 100%);
+  margin-bottom: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #3b82f6;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.15);
+}
+
+.rodape {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+  font-size: 0.95rem;
+  background: rgba(255,255,255,0.8);
+  border-radius: 12px;
+  margin-top: 2rem;
+  backdrop-filter: blur(10px);
+}
+
+/* ========================================
+   CODE BLOCKS
+   ======================================== */
+pre {
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 1.5rem;
+  border-radius: 12px;
+  overflow-x: auto;
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+  margin: 1.5rem 0;
+  border: 1px solid #333;
+}
+
+code {
+  background: #f3f4f6;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 0.9em;
+  color: #1e40af;
+}
+
+/* ========================================
+   RESPONSIVIDADE
+   ======================================== */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  
+  .cabecalho {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .titulo h1 {
+    font-size: 2rem;
+  }
+  
+  .bloco {
+    padding: 1.5rem;
+  }
+  
+  .card {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .titulo h1 {
+    font-size: 1.6rem;
+  }
+  
+  pre {
+    font-size: 0.85rem;
+    padding: 1rem;
+  }
+}
+
+/* ========================================
+   SCROLLBAR PERSONALIZADA
+   ======================================== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
